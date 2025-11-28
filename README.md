@@ -1,2 +1,2 @@
-# app-project
-food deliveryproject
+# Flutter Food Delivery App
+Project skeleton placeholder.
